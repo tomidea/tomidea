@@ -4,7 +4,7 @@ Support engineer moving deliberately into AI automation engineering — building
 
 **Background:** technical support across Microsoft enterprise (Office 365, Azure AD) and SaaS, currently at Zapier building LLM automations and RAG pipelines used by real teams.
 
-**Currently building:** a hands-on portfolio covering Python + LLM APIs, RAG, AI agents, and an end-to-end GTM automation pipeline — deployed, documented, and on GitHub.
+**Currently building:** a hands-on portfolio covering Python + LLM APIs, RAG, AI agents, and an end-to-end GTM automation pipeline — documented and on GitHub.
 → [**sre-devops-ai-projects**](https://github.com/tomidea/sre-devops-ai-projects)
 
 **Currently learning:** LLM evaluation & observability — eval suites (RAGAS/DeepEval), tracing (Langfuse), and wiring reliability checks into CI so "it works" is something I can prove, not just claim.
